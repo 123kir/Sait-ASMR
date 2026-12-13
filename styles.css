@@ -728,3 +728,73 @@ section[id] { scroll-margin-top: 84px; }
   color: #9fb0a6;
   text-align: center;
 }
+
+/* ============================================================
+   11. Наш партнер
+   ============================================================ */
+.partner { background: var(--bg-alt); }
+
+.partner-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+.partner-card img {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  object-fit: cover;
+}
+.partner-card figcaption { flex: 1 1 260px; }
+.partner-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+  color: var(--primary-dark);
+}
+.partner-card p { margin: 0; color: var(--text-muted); }
+
+/* ============================================================
+   12. Подборка видео
+   ============================================================ */
+.media-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.media-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(95,132,113,.35);
+  box-shadow: var(--shadow-md);
+}
+.media-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-bottom: 1px solid var(--border);
+}
+.media-card h3 {
+  font-size: 1.05rem;
+  margin: 18px 22px 8px;
+}
+.media-card p {
+  margin: 0 22px 22px;
+  font-size: .92rem;
+  color: var(--text-muted);
+}
